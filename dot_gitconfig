@@ -1,0 +1,11 @@
+[user]
+	email = yi1306c12@gmail.com
+	name = yi1306c12
+[core]
+	pager = cat
+[credential "https://github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper = 
+	helper = !/usr/bin/gh auth git-credential
