@@ -22,8 +22,12 @@
 ################
 
 # See https://wiki.hypr.land/Configuring/Monitors/
-monitor=,preferred,auto,auto
-
+{{ if eq .chezmoi.hostname "pn42" }}
+monitor=DP-2,3840x2160,0x840,1
+monitor=HDMI-A-1,3840x2160,3840x0,1,transform,3
+{{ else }}
+monitor = ,preferred,auto,auto
+{{ end }}
 
 ###################
 ### MY PROGRAMS ###
